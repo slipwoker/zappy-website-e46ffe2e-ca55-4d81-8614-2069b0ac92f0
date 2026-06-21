@@ -2,13 +2,13 @@
 
 An interactive hardcoded learning simulator for aspiring web developers, built as a fully static HTML/CSS/JavaScript page with zero backend dependencies. The site features a hacker/high-tech aesthetic with a deep black background and neon green or purple accents, styled to resemble a terminal or code editor. Users click preset topic buttons to trigger pre-written educational content that appears inside the terminal with a simulated 'thinking' loading effect, creating an immersive and engaging self-paced coding learning experience.
 
-Source: https://-e46ffe2e.zappy5.app
+Source: https://example.com
 
 ---
 
 ## תכנת את העתיד שלך משורת הפקודה — הקוד של ירין
 
-URL: https://-e46ffe2e.zappy5.app
+URL: https://example.com
 Description: סימולטור למידה אינטראקטיבי וחינמי ללימודי פיתוח אתרים. בנה אתרים מאפס עם HTML, CSS ו-JavaScript בסביבת טרמינל האקרית אפלה. התחל לקודד עכשיו וצור תיק עבודות מרשים.
 
 תכנת את העתיד שלך משורת הפקודה — הקוד של ירין
@@ -842,7 +842,7 @@ Flexbox
 
 ## מדיניות פרטיות
 
-URL: https://-e46ffe2e.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -1109,7 +1109,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-e46ffe2e.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -1385,7 +1385,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-e46ffe2e.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -1680,7 +1680,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה רבה - הפנייה התקבלה | הקוד של ירין
 
-URL: https://-e46ffe2e.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: תודה שפנית אלינו! הודעתך התקבלה בהצלחה והצוות שלנו יחזור אליך בהקדם. המקום המושלם ללמוד HTML ו-CSS למתחילים ו- study web design online.
 
 תודה רבה - הפנייה התקבלה | הקוד של ירין
